@@ -11,7 +11,7 @@
 
     <style>
         body {
-            background-color: #e9eef6; /* fondo general suave */
+            background-color: #e9eef6; 
             color: #333;
             font-family: 'Segoe UI', sans-serif;
         }
@@ -24,7 +24,7 @@
 
         .navbar-brand {
             font-weight: bold;
-            color: #ffffff !important; /* azul moderno */
+            color: #ffffff !important;
             font-size: 1.25rem;
         }
 

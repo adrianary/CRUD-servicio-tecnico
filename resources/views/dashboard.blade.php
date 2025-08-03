@@ -91,7 +91,7 @@
     }
 
     .icon-color {
-        color: #0d6efd; /* Azul Bootstrap */
+        color: #0d6efd; 
     }
 
     h2 {
